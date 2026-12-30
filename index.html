@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tanecik — Gizlilik Politikası ve Kullanım Koşulları</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ecebec;
+      --surface: #f8f7f6;
+      --ink: #241f29;
+      --muted: #57515e;
+      --line: #d7d5da;
+      --accent: #d67a1b;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #22242b;
+        --surface: #2f313a;
+        --ink: #efeae4;
+        --muted: #bdb7b3;
+        --line: #393b45;
+        --accent: #e3ab50;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      padding: 24px 16px 64px;
+    }
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 28px;
+    }
+    .brand {
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .lang {
+      display: flex;
+      gap: 6px;
+    }
+    .lang button {
+      border: 1px solid var(--line);
+      background: transparent;
+      color: var(--muted);
+      font: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .lang button[aria-pressed="true"] {
+      background: var(--ink);
+      color: var(--bg);
+      border-color: var(--ink);
+    }
+    h1 {
+      font-size: 32px;
+      line-height: 1.18;
+      margin: 0 0 8px;
+      letter-spacing: -0.02em;
+    }
+    .updated {
+      font-size: 14px;
+      color: var(--muted);
+      margin: 0 0 32px;
+    }
+    h2 {
+      font-size: 20px;
+      margin: 28px 0 8px;
+      letter-spacing: -0.01em;
+    }
+    p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    hr {
+      border: 0;
+      border-top: 1px solid var(--line);
+      margin: 40px 0;
+    }
+    footer {
+      margin-top: 48px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      font-size: 14px;
+      color: var(--muted);
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="brand">Tanecik</div>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" id="btn-tr" aria-pressed="true">TR</button>
+        <button type="button" id="btn-en" aria-pressed="false">EN</button>
+      </div>
+    </header>
+
+    <section id="sec-tr" lang="tr">
+      <h1>Gizlilik Politikası</h1>
+      <p class="updated">Son güncelleme: 29 Aralık 2026</p>
+
+      <h2>Verilerin telefonunda durur</h2>
+      <p>Hedefin, adımların, işaretlerin ve notların yalnız cihazında saklanır. Hesap açman gerekmez ve bu içerikler bize gönderilmez.</p>
+
+      <h2>Reklam ve takip yok</h2>
+      <p>Tanecik reklam göstermez ve davranışını izleyen bir analiz aracı kullanmaz.</p>
+
+      <h2>Üçüncü taraf veri paylaşımı yok</h2>
+      <p>Uygulama hiçbir sunucuya kişisel ya da teknik veri göndermez ve üçüncü taraflarla veri paylaşmaz.</p>
+
+      <h2>Hatırlatmalar</h2>
+      <p>Günlük hatırlatmayı yalnız sen açarsan telefonun kendisi gösterir. Bunun için hiçbir bilgi dışarı gönderilmez; saatini Ayarlar’dan değiştirebilir ya da kapatabilirsin.</p>
+
+      <h2>Paylaşım kartı</h2>
+      <p>Paylaşım kartı yalnız sen paylaşmayı seçersen cihazından çıkar. Nereye gideceğine sen karar verirsin.</p>
+
+      <h2>Yedekleme ve silme</h2>
+      <p>Telefonunda yedekleme açıksa Android, uygulama verilerini senin Google hesabına yedekleyebilir. Uygulamayı silersen cihazındaki veriler de silinir.</p>
+
+      <h2>Hakların ve iletişim</h2>
+      <p>Gizlilik veya kullanım koşullarıyla ilgili soruların için Google Play sayfasındaki geliştirici iletişim adresini kullanabilirsin.</p>
+
+      <hr />
+
+      <h1>Kullanım Koşulları</h1>
+      <p class="updated">Son güncelleme: 29 Aralık 2026</p>
+
+      <h2>Tanecik ne yapar</h2>
+      <p>Tanecik, seçtiğin bir hedefi 8 alana ve 64 küçük adıma bölen kişisel bir planlama uygulamasıdır. Sağlık, finans veya hukuk danışmanlığı vermez; bu konulardaki kararların için bir uzmana danış.</p>
+
+      <h2>Tamamen ücretsiz kullanım</h2>
+      <p>Bu sürümde Tanecik tamamen ücretsiz ve reklamsızdır. Hedefin, 8 alan, 64 küçük adım, haftada bir zor gün hakkı, 18 haftalık iz, Pazar planı ve paylaşım kartı hiçbir ücret gerektirmeden açıktır.</p>
+
+      <h2>Değişiklikler ve iletişim</h2>
+      <p>Bu koşullar değişirse güncel hali burada yayımlanır. Soruların için Google Play sayfasındaki geliştirici iletişim adresini kullanabilirsin.</p>
+    </section>
+
+    <section id="sec-en" lang="en" hidden>
+      <h1>Privacy Policy</h1>
+      <p class="updated">Last updated: 29 December 2026</p>
+
+      <h2>Your data stays on your phone</h2>
+      <p>Your goal, steps, ticks and notes are stored only on your device. You don’t need an account and this content is not sent to us.</p>
+
+      <h2>No ads, no tracking</h2>
+      <p>Tanecik shows no ads and uses no analytics tool that follows your behaviour.</p>
+
+      <h2>No third-party data sharing</h2>
+      <p>The app sends no personal or technical data to any server and shares nothing with third parties.</p>
+
+      <h2>Reminders</h2>
+      <p>The daily reminder is shown by the phone itself, and only if you turn it on. Nothing is sent anywhere for it; you can change the time or turn it off in Settings.</p>
+
+      <h2>Share card</h2>
+      <p>The share card leaves your device only when you choose to share it. You decide where it goes.</p>
+
+      <h2>Backup and deletion</h2>
+      <p>If backup is on, Android may save app data to your own Google account. Deleting the app also deletes the data on your device.</p>
+
+      <h2>Your rights and contact</h2>
+      <p>For questions about privacy or these terms, use the developer contact on the Google Play page.</p>
+
+      <hr />
+
+      <h1>Terms of Use</h1>
+      <p class="updated">Last updated: 29 December 2026</p>
+
+      <h2>What Tanecik does</h2>
+      <p>Tanecik is a personal planning app that splits one goal into 8 areas and 64 small steps. It does not give medical, financial or legal advice; talk to a professional about those decisions.</p>
+
+      <h2>Completely free to use</h2>
+      <p>In this version Tanecik is completely free and ad-free. Your goal, 8 areas, 64 small steps, one hard day a week, the 18-week view, the Sunday plan and the share card are open with no fee or subscription.</p>
+
+      <h2>Changes and contact</h2>
+      <p>If these terms change, the current version is published here. For questions, use the developer contact on the Google Play page.</p>
+    </section>
+
+    <footer>Tanecik · com.taneyapim.tanecik</footer>
+  </main>
+
+  <script>
+    const trBtn = document.getElementById('btn-tr');
+    const enBtn = document.getElementById('btn-en');
+    const trSec = document.getElementById('sec-tr');
+    const enSec = document.getElementById('sec-en');
+    function setLang(lang) {
+      const isTr = lang === 'tr';
+      trSec.hidden = !isTr;
+      enSec.hidden = isTr;
+      trBtn.setAttribute('aria-pressed', String(isTr));
+      enBtn.setAttribute('aria-pressed', String(!isTr));
+      document.documentElement.lang = lang;
+    }
+    trBtn.addEventListener('click', () => setLang('tr'));
+    enBtn.addEventListener('click', () => setLang('en'));
+    if (navigator.language && !/^tr/i.test(navigator.language)) setLang('en');
+  </script>
+</body>
+</html>
